@@ -21,7 +21,7 @@
 ```text
 ┌──────────────────────────────────────────────────────────────────────┐
 │  ashmit@bengaluru:~$ whoami                                          │
-│  > ML engineer in the making · product designer · co-founder         │
+│  > ML engineer in the making · product designer         │
 │                                                                      │
 │  ashmit@bengaluru:~$ cat about.txt                                   │
 │  > Engineering student @ Sir MVIT, Bengaluru (2028)                  │
